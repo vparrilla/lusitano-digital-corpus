@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the canonical Zenodo dataset."
+title: "Lusitano Digital Corpus – The 247 Counterpoint Examples from F-Pn Esp. 219 (ca. 1550)"
+type: dataset
+authors:
+  - family-names: Parrilla López
+    given-names: Vicente
+    orcid: "https://orcid.org/0000-0002-9219-6156"
+doi: 10.5281/zenodo.17865922
+url: "https://doi.org/10.5281/zenodo.17865922"
+repository-code: "https://github.com/vparrilla/lusitano-digital-corpus"
+license: CC-BY-4.0
+keywords:
+  - Renaissance music
+  - improvised counterpoint
+  - counterpoint
+  - music theory
+  - MusicXML
+  - digital corpus
+  - early music
+  - research data
+  - Vicente Lusitano
